@@ -1,2 +1,1 @@
-Benvenuto nella wiki del POS!
-se sei arrivato qui dal POS
+Benvenuto nella wiki del POS! WIP
